@@ -1,0 +1,3 @@
+Welcome to the puzzlex wiki!
+
+This wiki will grow as time progresses... 
